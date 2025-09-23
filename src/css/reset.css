@@ -8,27 +8,38 @@ p {
   margin: 0;
 }
 
-p:last-child {
-  margin-bottom: 0;
-}
 
 ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
-
 a {
   color: currentColor;
   text-decoration: none;
 }
-
-button {
-  cursor: pointer;
-}
-
 img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 250px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+padding: 8px 16px;
+width: 91px;
+height: 40px;
+background-color: #4e75ff;
+font-family: "Montserrat", sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.04em;
+color: #fff;
 }
