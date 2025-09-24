@@ -1,4 +1,3 @@
-
 import SimpleLightbox from 'simplelightbox';
 import 'simplelightbox/dist/simple-lightbox.min.css';
 
@@ -29,7 +28,7 @@ export function createGallery(images) {
     .join('');
 
   galleryContainer.insertAdjacentHTML('beforeend', markup);
-  lightbox.refresh();
+  lightbox.refresh(); 
 }
 
 export function clearGallery() {
@@ -37,9 +36,9 @@ export function clearGallery() {
 }
 
 export function showLoader() {
-  loader.classList.add('is-visible');
+  loader.classList.add('is-visible'); 
 }
 
 export function hideLoader() {
-  loader.classList.remove('is-visible');
+  loader.classList.remove('is-visible'); 
 }

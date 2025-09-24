@@ -24,10 +24,6 @@ img {
   height: auto;
 }
 
-input[type="text"] {
-  padding: 10px;
-  width: 250px;
-}
 
 button {
   cursor: pointer;
@@ -42,4 +38,6 @@ font-size: 16px;
 line-height: 1.5;
 letter-spacing: 0.04em;
 color: #fff;
+margin-bottom: 20px;
+border: 1px solid #808080;
 }
